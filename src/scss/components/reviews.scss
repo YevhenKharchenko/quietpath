@@ -56,11 +56,11 @@
 }
 
 .reviews-item-rating {
-  font-family: 'Lato', sans-serif;
-  font-weight: 500;
+  font-family: 'Urbanist', sans-serif;
+  font-weight: 600;
   font-size: 18px;
   line-height: 1.5;
-  color: #c98b3a;
+  color: #da6806;
   margin-bottom: 8px;
 
   @include media(desktop) {
@@ -69,11 +69,11 @@
 }
 
 .reviews-item-text {
-  font-family: 'Lato', sans-serif;
+  font-family: 'Urbanist', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  color: #f5efe0;
+  color: #254a74;
   margin-bottom: 8px;
 
   @include media(desktop) {
@@ -82,12 +82,12 @@
 }
 
 .reviews-item-name {
-  font-family: 'Lato', sans-serif;
-  font-weight: 500;
+  font-family: 'Urbanist', sans-serif;
+  font-weight: 600;
   font-size: 18px;
   line-height: 1.5;
   text-align: right;
-  color: #9b6fbf;
+  color: #326db2;
 
   @include media(desktop) {
     font-size: 20px;
