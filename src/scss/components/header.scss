@@ -1,5 +1,5 @@
 .header {
-  background: #0d0a1e;
+  background: #fefefe;
   padding: 6px 0;
   position: fixed;
   width: 100%;
@@ -40,16 +40,16 @@
   @include media(desktop) {
     display: flex;
     align-items: center;
-    gap: 50px;
+    gap: 32px;
   }
 }
 
 .nav-list-link {
-  font-family: 'Lato', sans-serif;
+  font-family: 'Urbanist', sans-serif;
   font-weight: 400;
   font-size: 18px;
   line-height: 1.5;
-  color: #f5efe0;
+  color: #254a74;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -73,11 +73,11 @@
 }
 
 .menu-icon {
-  stroke: #f5efe0;
+  stroke: #254a74;
 }
 
 .close-icon {
-  stroke: #f5efe0;
+  stroke: #254a74;
 }
 
 .close-btn {
